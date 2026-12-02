@@ -13,6 +13,7 @@ This project builds the PostgreSQL container image of `vibetype`, an event commu
   - pgvector is built with an empty `OPTFLAGS`, as the default `-march=native` would tie the image to the build machine's CPU
   - The arm64 build compiles under emulation and takes about 25 minutes in CI
 - The base stays on Alpine, as a switch of the C library changes the collation of existing databases, which invalidates their text indexes
+- mimalloc replaces musl's allocator through `LD_PRELOAD`, as musl unmaps freed memory so eagerly that allocation-heavy functions like `ts_rank_cd` run over ten times slower than on glibc
 - Renovate tracks PostGIS and pgvector through the `# renovate:` comments in the `Dockerfile`, and does not merge updates automatically that need care:
   - a new PostgreSQL major needs a `pg_upgrade` of every deployed database
   - a new PostGIS major renames its library, so existing databases fail until they are upgraded; a minor only needs `SELECT postgis_extensions_upgrade()` at some point

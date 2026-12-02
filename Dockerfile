@@ -74,9 +74,13 @@ RUN apk add --no-cache \
       gmp \
       json-c \
       libstdc++ \
+      mimalloc2 \
       pcre2 \
       proj \
       protobuf-c \
       sfcgal
 
 COPY --from=build /srv/extensions/usr/local /usr/local
+
+# musl's allocator returns freed memory to the kernel after every row, so a query calling `ts_rank_cd` per row spends most of its time on page faults and runs over ten times slower than with glibc.
+ENV LD_PRELOAD=/usr/lib/libmimalloc.so.2

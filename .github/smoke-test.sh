@@ -30,6 +30,7 @@ fail() {
   exit 1
 }
 
+query "SELECT pg_read_file('/proc/self/maps') LIKE '%libmimalloc%'" | grep -qx t || fail 'mimalloc is not preloaded'
 query 'CREATE EXTENSION postgis' >/dev/null || fail 'PostGIS is not installed'
 query 'CREATE EXTENSION vector' >/dev/null || fail 'pgvector is not installed'
 

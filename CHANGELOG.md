@@ -1,3 +1,9 @@
+## [2.0.1](https://github.com/maevsi/postgres/compare/2.0.0...2.0.1) (2026-12-02)
+
+### Bug Fixes
+
+* **image:** preload mimalloc ([#4](https://github.com/maevsi/postgres/issues/4)) ([c6eeff5](https://github.com/maevsi/postgres/commit/c6eeff5913bd16f06792784281d37fcf7d65885a))
+
 ## [2.0.0](https://github.com/maevsi/postgres/compare/1.0.1...2.0.0) (2026-11-30)
 
 ### ⚠ BREAKING CHANGES

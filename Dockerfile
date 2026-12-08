@@ -6,7 +6,7 @@
 ########################
 # Provide the base.
 
-FROM postgres:19.0-alpine3.24@sha256:cac45fb483caee3668946088a1c0532db89d5285c28dbfeac889b4068296e06f AS base
+FROM postgres:19.0-alpine3.24@sha256:10a21b9b9a2c810d9624be139ccf1cb597b5a3c502f535185dacc46c321bbb61 AS base
 
 
 ########################

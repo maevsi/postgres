@@ -31,6 +31,5 @@
       "matchPackageNames": ["pgvector/pgvector"],
       "matchUpdateTypes": ["major", "minor"]
     }
-  ],
-  "semanticCommitType": "fix"
+  ]
 }

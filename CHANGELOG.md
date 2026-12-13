@@ -1,3 +1,11 @@
+## [2.0.4](https://github.com/maevsi/postgres/compare/2.0.3...2.0.4) (2026-12-13)
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#8](https://github.com/maevsi/postgres/issues/8)) ([4386f04](https://github.com/maevsi/postgres/commit/4386f049d8eca3a0528a2ba59eb43c01cdde0eb0))
+* **docker:** refresh base images ([ee76641](https://github.com/maevsi/postgres/commit/ee7664161061820448c8e018ed7dc90e1e736860))
+* **docker:** restore base image digest ([#9](https://github.com/maevsi/postgres/issues/9)) ([83d553f](https://github.com/maevsi/postgres/commit/83d553f580ebf9d94b2f90f7a8ef8ae7bbd223b4))
+
 ## [2.0.3](https://github.com/maevsi/postgres/compare/2.0.2...2.0.3) (2026-12-10)
 
 ### Bug Fixes

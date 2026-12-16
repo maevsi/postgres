@@ -1,3 +1,9 @@
+## [2.0.5](https://github.com/maevsi/postgres/compare/2.0.4...2.0.5) (2026-12-16)
+
+### Bug Fixes
+
+* **docker:** refresh base images ([3a71059](https://github.com/maevsi/postgres/commit/3a71059a9f1aa5ecc409ef1cf5c32d0352cb94ee))
+
 ## [2.0.4](https://github.com/maevsi/postgres/compare/2.0.3...2.0.4) (2026-12-13)
 
 ### Bug Fixes

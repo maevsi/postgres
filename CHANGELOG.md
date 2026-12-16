@@ -1,3 +1,9 @@
+## [2.0.6](https://github.com/maevsi/postgres/compare/2.0.5...2.0.6) (2026-12-16)
+
+### Bug Fixes
+
+* **docker:** resolve dockerfile lint findings ([#10](https://github.com/maevsi/postgres/issues/10)) ([72d2ea0](https://github.com/maevsi/postgres/commit/72d2ea0fbd9b97213c53de6cc43da4941aae216c))
+
 ## [2.0.5](https://github.com/maevsi/postgres/compare/2.0.4...2.0.5) (2026-12-16)
 
 ### Bug Fixes

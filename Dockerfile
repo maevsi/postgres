@@ -17,7 +17,7 @@ FROM base AS build
 # renovate: datasource=github-tags depName=postgis/postgis
 ENV POSTGIS_VERSION=3.7.0
 # renovate: datasource=github-tags depName=pgvector/pgvector
-ENV PGVECTOR_VERSION=v0.8.7
+ENV PGVECTOR_VERSION=v1.0.0
 
 ADD https://github.com/postgis/postgis.git#${POSTGIS_VERSION} /usr/src/postgis
 ADD https://github.com/pgvector/pgvector.git#${PGVECTOR_VERSION} /usr/src/pgvector
